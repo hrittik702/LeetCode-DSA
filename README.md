@@ -7,11 +7,13 @@ LeetCode Problems + Approach + Solutions
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/hrittik702/LeetCode-DSA/tree/master/0001-two-sum) |
+| [0088-merge-sorted-array](https://github.com/hrittik702/LeetCode-DSA/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/hrittik702/LeetCode-DSA/tree/master/0136-single-number) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/hrittik702/LeetCode-DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Sorting
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/hrittik702/LeetCode-DSA/tree/master/0088-merge-sorted-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/hrittik702/LeetCode-DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Heap (Priority Queue)
 |  |
@@ -44,4 +46,8 @@ LeetCode Problems + Approach + Solutions
 |  |
 | ------- |
 | [0136-single-number](https://github.com/hrittik702/LeetCode-DSA/tree/master/0136-single-number) |
+## Two Pointers
+|  |
+| ------- |
+| [0088-merge-sorted-array](https://github.com/hrittik702/LeetCode-DSA/tree/master/0088-merge-sorted-array) |
 <!---LeetCode Topics End-->
