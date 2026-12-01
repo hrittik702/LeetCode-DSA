@@ -50,4 +50,8 @@ LeetCode Problems + Approach + Solutions
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/hrittik702/LeetCode-DSA/tree/master/0088-merge-sorted-array) |
+## String
+|  |
+| ------- |
+| [0058-length-of-last-word](https://github.com/hrittik702/LeetCode-DSA/tree/master/0058-length-of-last-word) |
 <!---LeetCode Topics End-->
