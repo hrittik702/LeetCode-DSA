@@ -32,6 +32,7 @@ LeetCode Problems + Approach + Solutions
 | [0066-plus-one](https://github.com/hrittik702/LeetCode-DSA/tree/master/0066-plus-one) |
 | [0231-power-of-two](https://github.com/hrittik702/LeetCode-DSA/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/hrittik702/LeetCode-DSA/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/hrittik702/LeetCode-DSA/tree/master/0342-power-of-four) |
 | [0507-perfect-number](https://github.com/hrittik702/LeetCode-DSA/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/hrittik702/LeetCode-DSA/tree/master/0509-fibonacci-number) |
 ## Dynamic Programming
@@ -43,6 +44,7 @@ LeetCode Problems + Approach + Solutions
 | ------- |
 | [0231-power-of-two](https://github.com/hrittik702/LeetCode-DSA/tree/master/0231-power-of-two) |
 | [0326-power-of-three](https://github.com/hrittik702/LeetCode-DSA/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/hrittik702/LeetCode-DSA/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/hrittik702/LeetCode-DSA/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
@@ -53,6 +55,7 @@ LeetCode Problems + Approach + Solutions
 | ------- |
 | [0136-single-number](https://github.com/hrittik702/LeetCode-DSA/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/hrittik702/LeetCode-DSA/tree/master/0231-power-of-two) |
+| [0342-power-of-four](https://github.com/hrittik702/LeetCode-DSA/tree/master/0342-power-of-four) |
 ## Two Pointers
 |  |
 | ------- |
