@@ -36,11 +36,13 @@ LeetCode Problems + Approach + Solutions
 | [0342-power-of-four](https://github.com/hrittik702/LeetCode-DSA/tree/master/0342-power-of-four) |
 | [0507-perfect-number](https://github.com/hrittik702/LeetCode-DSA/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/hrittik702/LeetCode-DSA/tree/master/0509-fibonacci-number) |
+| [1137-n-th-tribonacci-number](https://github.com/hrittik702/LeetCode-DSA/tree/master/1137-n-th-tribonacci-number) |
 ## Dynamic Programming
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/hrittik702/LeetCode-DSA/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/hrittik702/LeetCode-DSA/tree/master/0509-fibonacci-number) |
+| [1137-n-th-tribonacci-number](https://github.com/hrittik702/LeetCode-DSA/tree/master/1137-n-th-tribonacci-number) |
 ## Recursion
 |  |
 | ------- |
@@ -53,6 +55,7 @@ LeetCode Problems + Approach + Solutions
 | ------- |
 | [0070-climbing-stairs](https://github.com/hrittik702/LeetCode-DSA/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/hrittik702/LeetCode-DSA/tree/master/0509-fibonacci-number) |
+| [1137-n-th-tribonacci-number](https://github.com/hrittik702/LeetCode-DSA/tree/master/1137-n-th-tribonacci-number) |
 ## Bit Manipulation
 |  |
 | ------- |
