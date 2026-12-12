@@ -37,6 +37,7 @@ LeetCode Problems + Approach + Solutions
 | [0507-perfect-number](https://github.com/hrittik702/LeetCode-DSA/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/hrittik702/LeetCode-DSA/tree/master/0509-fibonacci-number) |
 | [1137-n-th-tribonacci-number](https://github.com/hrittik702/LeetCode-DSA/tree/master/1137-n-th-tribonacci-number) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/hrittik702/LeetCode-DSA/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -62,6 +63,7 @@ LeetCode Problems + Approach + Solutions
 | [0136-single-number](https://github.com/hrittik702/LeetCode-DSA/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/hrittik702/LeetCode-DSA/tree/master/0231-power-of-two) |
 | [0342-power-of-four](https://github.com/hrittik702/LeetCode-DSA/tree/master/0342-power-of-four) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/hrittik702/LeetCode-DSA/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Two Pointers
 |  |
 | ------- |
