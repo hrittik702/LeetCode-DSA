@@ -9,6 +9,7 @@ LeetCode Problems + Approach + Solutions
 | [0001-two-sum](https://github.com/hrittik702/LeetCode-DSA/tree/master/0001-two-sum) |
 | [0066-plus-one](https://github.com/hrittik702/LeetCode-DSA/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/hrittik702/LeetCode-DSA/tree/master/0088-merge-sorted-array) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/hrittik702/LeetCode-DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/hrittik702/LeetCode-DSA/tree/master/0136-single-number) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/hrittik702/LeetCode-DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Sorting
@@ -42,6 +43,7 @@ LeetCode Problems + Approach + Solutions
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/hrittik702/LeetCode-DSA/tree/master/0070-climbing-stairs) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/hrittik702/LeetCode-DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0509-fibonacci-number](https://github.com/hrittik702/LeetCode-DSA/tree/master/0509-fibonacci-number) |
 | [1137-n-th-tribonacci-number](https://github.com/hrittik702/LeetCode-DSA/tree/master/1137-n-th-tribonacci-number) |
 ## Recursion
